@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google Cloud Hosting & Architecture</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Google Cloud page home">
+      <span class="brand-mark">
+        <span class="blue"></span>
+        <span class="red"></span>
+        <span class="yellow"></span>
+        <span class="green"></span>
+      </span>
+      <span>CloudScope</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#hosting">Hosting</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#history">How it was made</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Google Cloud explained</p>
+        <h1>Build, host, and scale apps on Google's global cloud.</h1>
+        <p class="hero-text">Google Cloud is a set of computing, storage, networking, data, and AI services that run on infrastructure built for Google-scale products. It helps teams deploy websites, APIs, databases, containers, analytics pipelines, and machine learning systems without buying their own data centers.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#hosting">Explore hosting</a>
+          <a class="secondary-button" href="#architecture">See architecture</a>
+        </div>
+      </div>
+      <div class="hero-media" aria-label="Cloud infrastructure illustration">
+        <img src="assets/cloud-hero.svg" alt="Illustration of cloud services, servers, and network connections">
+      </div>
+    </section>
+
+    <section class="stats-band" aria-label="Google Cloud scale highlights">
+      <article>
+        <strong>43</strong>
+        <span>global regions</span>
+      </article>
+      <article>
+        <strong>130</strong>
+        <span>zones</span>
+      </article>
+      <article>
+        <strong>200+</strong>
+        <span>countries connected</span>
+      </article>
+      <article>
+        <strong>10M km</strong>
+        <span>terrestrial and subsea fiber</span>
+      </article>
+    </section>
+
+    <section id="hosting" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Hosting services</p>
+        <h2>Choose the right level of control</h2>
+        <p>Google Cloud hosting is not one single product. You pick from managed platforms, virtual machines, containers, and serverless tools depending on how much infrastructure you want to manage.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <span class="service-icon blue-icon">CR</span>
+          <h3>Cloud Run</h3>
+          <p>Deploy containerized web apps and APIs without managing servers. It automatically scales up for traffic and scales down when idle.</p>
+        </article>
+        <article class="service-card">
+          <span class="service-icon red-icon">CE</span>
+          <h3>Compute Engine</h3>
+          <p>Run virtual machines when you need operating-system control, custom networking, GPUs, or traditional server workloads.</p>
+        </article>
+        <article class="service-card">
+          <span class="service-icon yellow-icon">GKE</span>
+          <h3>Google Kubernetes Engine</h3>
+          <p>Operate container clusters with Kubernetes for microservices, rolling deployments, service discovery, and resilient scaling.</p>
+        </article>
+        <article class="service-card">
+          <span class="service-icon green-icon">AE</span>
+          <h3>App Engine</h3>
+          <p>Host applications on a managed platform where Google handles infrastructure, patching, load balancing, and scaling.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="architecture" class="architecture-section">
+      <div class="architecture-copy">
+        <p class="eyebrow">Cloud architecture</p>
+        <h2>Regions, zones, and services work together</h2>
+        <p>Under the services are physical machines in data centers. Google Cloud organizes them into global resources, geographic regions, and zones. A zone is designed as an isolated failure domain, while zones in the same region are connected with high-bandwidth, low-latency networking.</p>
+        <ul class="check-list">
+          <li>Global resources like VPC networks can span regions.</li>
+          <li>Regional resources keep apps close to users and data residency needs.</li>
+          <li>Zonal resources, like many VM disks, live with the compute that uses them.</li>
+        </ul>
+      </div>
+      <div class="architecture-image">
+        <img src="assets/architecture-diagram.svg" alt="Simplified Google Cloud architecture diagram showing users, load balancing, regions, zones, compute, data, security, and monitoring">
+      </div>
+    </section>
+
+    <section id="history" class="section story-section">
+      <div class="section-heading">
+        <p class="eyebrow">How it was made</p>
+        <h2>From Google's internal systems to a public cloud</h2>
+      </div>
+      <div class="timeline">
+        <article>
+          <span>1</span>
+          <h3>Google built massive infrastructure for its own products</h3>
+          <p>Search, Gmail, YouTube, Maps, and Docs needed fast global networks, custom data centers, distributed storage, and automated operations.</p>
+        </article>
+        <article>
+          <span>2</span>
+          <h3>Those patterns became cloud services</h3>
+          <p>Google exposed building blocks such as compute, storage, databases, networking, analytics, AI, and developer tools as managed services.</p>
+        </article>
+        <article>
+          <span>3</span>
+          <h3>App Engine started the platform era</h3>
+          <p>Google announced App Engine in 2008 as an early way to develop and host apps in Google-managed data centers. More services were added over time.</p>
+        </article>
+        <article>
+          <span>4</span>
+          <h3>The platform evolved for modern apps</h3>
+          <p>Today, teams combine serverless hosting, Kubernetes, VMs, managed databases, observability, security, and AI tools into production architectures.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="callout">
+      <div>
+        <p class="eyebrow">Simple mental model</p>
+        <h2>Google Cloud gives you building blocks, not just servers.</h2>
+      </div>
+      <p>You design an app by choosing services, placing them in the right regions and zones, connecting them through secure networks, and letting managed systems handle scaling, reliability, monitoring, and updates.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Educational project about Google Cloud hosting and architecture.</p>
+    <p>Sources: <a href="https://docs.cloud.google.com/docs/overview">Google Cloud overview</a>, <a href="https://cloud.google.com/about/locations">Google Cloud locations</a>, <a href="https://docs.cloud.google.com/architecture/framework">Google Cloud Well-Architected Framework</a>.</p>
+  </footer>
+</body>
+</html>
